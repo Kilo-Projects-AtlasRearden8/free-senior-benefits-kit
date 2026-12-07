@@ -43,6 +43,15 @@ describe('Kit file existence', () => {
   test('idea.md exists', () => {
     assert.ok(fs.existsSync(path.join(root, 'idea.md')));
   });
+  test('checklist.md exists', () => {
+    assert.ok(fs.existsSync(path.join(root, 'checklist.md')));
+  });
+  test('tracker.md exists', () => {
+    assert.ok(fs.existsSync(path.join(root, 'tracker.md')));
+  });
+  test('log.md exists', () => {
+    assert.ok(fs.existsSync(path.join(root, 'log.md')));
+  });
 });
 
 describe('HTML content validation', () => {
@@ -96,6 +105,40 @@ describe('HTML content validation', () => {
     for (const f of files) {
       const html = read(f);
       assert.match(html, /script\.js/);
+    }
+  });
+});
+
+describe('Markdown content validation', () => {
+  test('checklist.md has checkboxes for each benefit', () => {
+    const md = read('checklist.md');
+    assert.match(md, /Social Security retirement/);
+    assert.match(md, /Social Security disability/);
+    assert.match(md, /Supplemental Security Income/);
+    assert.match(md, /Medicare/);
+    assert.match(md, /SNAP/);
+    assert.match(md, /Property-tax relief/);
+    assert.match(md, /\[ \]/);
+  });
+  test('tracker.md has table rows for tracking', () => {
+    const md = read('tracker.md');
+    assert.match(md, /Benefit/);
+    assert.match(md, /Confirmation number/);
+    assert.match(md, /Status/);
+    assert.match(md, /Tips/);
+  });
+  test('log.md has table rows for appointments', () => {
+    const md = read('log.md');
+    assert.match(md, /Date/);
+    assert.match(md, /Person spoken with/);
+    assert.match(md, /What was discussed/);
+    assert.match(md, /Phone-call script/);
+  });
+  test('All Markdown files contain credit to Asdale Dynamics, LLC', () => {
+    const files = ['checklist.md', 'tracker.md', 'log.md'];
+    for (const f of files) {
+      const md = read(f);
+      assert.match(md, /Asdale Dynamics, LLC/);
     }
   });
 });
@@ -156,6 +199,7 @@ describe('No placeholder content', () => {
   ];
   const sourceFiles = [
     'index.html', 'checklist.html', 'tracker.html', 'log.html',
+    'checklist.md', 'tracker.md', 'log.md',
     'style.css', 'print.css', 'script.js', 'LICENSE'
   ];
   for (const f of sourceFiles) {
