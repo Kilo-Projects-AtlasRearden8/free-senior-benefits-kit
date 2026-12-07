@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benefit Checklist | Free Senior Benefits Kit | Asdale Dynamics, LLC</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="print.css" media="print">
+</head>
+<body>
+<header class="noprint">
+  <h1>Benefit Checklist</h1>
+  <p>Check which benefits you may qualify for, track the documents you need, and mark what you&rsquo;ve applied for. Print this page and keep it with your paperwork.</p>
+  <div class="toolbar">
+    <a class="btn secondary" href="index.html">Back to kit</a>
+    <button class="btn" id="print-btn">Print checklist</button>
+  </div>
+</header>
+<main>
+  <section>
+    <h2>Benefit checklist</h2>
+    <p class="small">Check the boxes that apply to you. A checkmark means &ldquo;I may qualify &mdash; look into applying.&rdquo; It is not a guarantee of benefits.</p>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:22%">Benefit</th>
+          <th style="width:14%">May qualify</th>
+          <th style="width:14%">Applied</th>
+          <th style="width:16%">Date applied</th>
+          <th style="width:14%">Status</th>
+          <th>Documents needed / notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Social Security retirement</strong><br><span class="small">Age 62+. Apply up to 4 months before you want payments to start.</span></td>
+          <td><label class="checkbox-group"><input type="checkbox" name="ss-qualify"> <span>Yes</span></label></td>
+          <td><label class="checkbox-group"><input type="checkbox" name="ss-applied"> <span>Yes</span></label></td>
+          <td><input type="date" name="ss-date"></td>
+          <td><select name="ss-status"><option value="">Pick&hellip;</option><option>Not started</option><option>In progress</option><option>Approved</option><option>Denied</option><option>Appealing</option></select></td>
+          <td><textarea name="ss-notes" placeholder="e.g. birth certificate, W-2s, Social Security statement"></textarea></td>
+        </tr>
+        <tr>
+          <td><strong>Social Security disability (SSDI)</strong><br><span class="small">If you can&rsquo;t work because of a health condition expected to last 12+ months or result in death.</span></td>
+          <td><label class="checkbox-group"><input type="checkbox" name="ssdi-qualify"> <span>Yes</span></label></td>
+          <td><label class="checkbox-group"><input type="checkbox" name="ssdi-applied"> <span>Yes</span></label></td>
+          <td><input type="date" name="ssdi-date"></td>
+          <td><select name="ssdi-status"><option value="">Pick&hellip;</option><option>Not started</option><option>In progress</option><option>Approved</option><option>Denied</option><option>Appealing</option></select></td>
+          <td><textarea name="ssdi-notes" placeholder="e.g. medical records, doctor statements, work history"></textarea></td>
+        </tr>
+        <tr>
+          <td><strong>Supplemental Security Income (SSI)</strong><br><span class="small">Monthly payments for people 65+ or disabled with limited income and resources.</span></td>
+          <td><label class="checkbox-group"><input type="checkbox" name="ssi-qualify"> <span>Yes</span></label></td>
+          <td><label class="checkbox-group"><input type="checkbox" name="ssi-applied"> <span>Yes</span></label></td>
+          <td><input type="date" name="ssi-date"></td>
+          <td><select name="ssi-status"><option value="">Pick&hellip;</option><option>Not started</option><option>In progress</option><option>Approved</option><option>Denied</option><option>Appealing</option></select></td>
+          <td><textarea name="ssi-notes" placeholder="e.g. bank statements, proof of income, rent receipt"></textarea></td>
+        </tr>
+        <tr>
+          <td><strong>Medicare</strong><br><span class="small">Health insurance at 65, or younger with certain disabilities. Watch your enrollment windows.</span></td>
+          <td><label class="checkbox-group"><input type="checkbox" name="medicare-qualify"> <span>Yes</span></label></td>
+          <td><label class="checkbox-group"><input type="checkbox" name="medicare-applied"> <span>Yes</span></label></td>
+          <td><input type="date" name="medicare-date"></td>
+          <td><select name="medicare-status"><option value="">Pick&hellip;</option><option>Not started</option><option>In progress</option><option>Approved</option><option>Denied</option><option>Appealing</option></select></td>
+          <td><textarea name="medicare-notes" placeholder="e.g. Medicare card, current plan, Part D drug list"></textarea></td>
+        </tr>
+        <tr>
+          <td><strong>Medicare Savings Program</strong><br><span class="small">State help paying Medicare premiums, deductibles, and copays if income is limited.</span></td>
+          <td><label class="checkbox-group"><input type="checkbox" name="msp-qualify"> <span>Yes</span></label></td>
+          <td><label class="checkbox-group"><input type="checkbox" name="msp-applied"> <span>Yes</span></label></td>
+          <td><input type="date" name="msp-date"></td>
+          <td><select name="msp-status"><option value="">Pick&hellip;</option><option>Not started</option><option>In progress</option><option>Approved</option><option>Denied</option><option>Appealing</option></select></td>
+          <td><textarea name="msp-notes" placeholder="e.g. state Medicaid office, income proof"></textarea></td>
+        </tr>
+        <tr>
+          <td><strong>Extra Help (Medicare Part D)</strong><br><span class="small">Low-cost prescription-drug coverage for people with limited income and resources.</span></td>
+          <td><label class="checkbox-group"><input type="checkbox" name="extrahelp-qualify"> <span>Yes</span></label></td>
+          <td><label class="checkbox-group"><input type="checkbox" name="extrahelp-applied"> <span>Yes</span></label></td>
+          <td><input type="date" name="extrahelp-date"></td>
+          <td><select name="extrahelp-status"><option value="">Pick&hellip;</option><option>Not started</option><option>In progress</option><option>Approved</option><option>Denied</option><option>Appealing</option></select></td>
+          <td><textarea name="extrahelp-notes" placeholder="e.g. drug list, pharmacy, Social Security application number"></textarea></td>
+        </tr>
+        <tr>
+          <td><strong>SNAP (food assistance)</strong><br><span class="small">Monthly grocery money on an EBT card. Eligibility is based on income and household size.</span></td>
+          <td><label class="checkbox-group"><input type="checkbox" name="snap-qualify"> <span>Yes</span></label></td>
+          <td><label class="checkbox-group"><input type="checkbox" name="snap-applied"> <span>Yes</span></label></td>
+          <td><input type="date" name="snap-date"></td>
+          <td><select name="snap-status"><option value="">Pick&hellip;</option><option>Not started</option><option>In progress</option><option>Approved</option><option>Denied</option><option>Appealing</option></select></td>
+          <td><textarea name="snap-notes" placeholder="e.g. SNAP office phone, case number, recertification date"></textarea></td>
+        </tr>
+        <tr>
+          <td><strong>Property-tax relief</strong><br><span class="small">Homestead exemption, senior freeze, or circuit-breaker credit. Rules vary by county &mdash; call your assessor.</span></td>
+          <td><label class="checkbox-group"><input type="checkbox" name="tax-qualify"> <span>Yes</span></label></td>
+          <td><label class="checkbox-group"><input type="checkbox" name="tax-applied"> <span>Yes</span></label></td>
+          <td><input type="date" name="tax-date"></td>
+          <td><select name="tax-status"><option value="">Pick&hellip;</option><option>Not started</option><option>In progress</option><option>Approved</option><option>Denied</option><option>Appealing</option></select></td>
+          <td><textarea name="tax-notes" placeholder="e.g. county assessor phone, exemption deadline, property tax bill"></textarea></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="page noprint">
+    <h2>Before you apply &mdash; gather these documents</h2>
+    <ul>
+      <li>Social Security card or number</li>
+      <li>Birth certificate or proof of age</li>
+      <li>Photo ID (driver&rsquo;s license, state ID, or passport)</li>
+      <li>Recent bank statements</li>
+      <li>Proof of income (award letters, pay stubs, tax forms)</li>
+      <li>Medicare card (if you have one)</li>
+      <li>Rent receipts or mortgage statements</li>
+      <li>Property tax bill (for property-tax relief)</li>
+      <li>Utility bills (for some programs)</li>
+    </ul>
+    <p class="small">Tip: make copies before you send anything. Keep the originals.</p>
+  </section>
+
+  <footer>
+    &copy; 2026 <strong>Asdale Dynamics, LLC</strong>. Not legal, tax, or medical advice.
+  </footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

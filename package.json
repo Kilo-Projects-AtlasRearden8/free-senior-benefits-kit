@@ -1,0 +1,15 @@
+{
+  "name": "free-senior-benefits-kit",
+  "version": "1.0.0",
+  "description": "Printable, no-account benefit kit for seniors claiming Social Security, Medicare, SNAP, and property-tax relief. Fillable benefit checklist, application tracker, and appointment log. Credit Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 Asdale Dynamics, LLC",
+  "author": "Asdale Dynamics, LLC",
+  "homepage": "https://dylanasdale.github.io",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

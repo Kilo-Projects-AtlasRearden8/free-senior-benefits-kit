@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Application Tracker | Free Senior Benefits Kit | Asdale Dynamics, LLC</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="print.css" media="print">
+</head>
+<body>
+<header class="noprint">
+  <h1>Application Tracker</h1>
+  <p>Record every benefit application you send &mdash; date, method, confirmation number, and status &mdash; so nothing gets lost.</p>
+  <div class="toolbar">
+    <a class="btn secondary" href="index.html">Back to kit</a>
+    <button class="btn" id="print-btn">Print tracker</button>
+  </div>
+</header>
+<main>
+  <section>
+    <h2>Application tracker</h2>
+    <p class="small">Fill in one row per application. Update the status each time you hear back. Bring this sheet to appointments.</p>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:16%">Benefit</th>
+          <th style="width:16%">Agency / office</th>
+          <th style="width:11%">Date applied</th>
+          <th style="width:11%">Method</th>
+          <th style="width:14%">Confirmation number</th>
+          <th style="width:12%">Follow-up date</th>
+          <th style="width:11%">Status</th>
+          <th>Outcome / notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><input type="text" name="tr-benefit-1" placeholder="e.g. SNAP"></td>
+          <td><input type="text" name="tr-office-1" placeholder="e.g. county SNAP office"></td>
+          <td><input type="date" name="tr-date-1"></td>
+          <td><select name="tr-method-1"><option value="">Pick&hellip;</option><option>Online</option><option>Phone</option><option>Mail</option><option>In person</option></select></td>
+          <td><input type="text" name="tr-confirm-1" placeholder="confirmation #"></td>
+          <td><input type="date" name="tr-followup-1"></td>
+          <td><select name="tr-status-1"><option value="">Pick&hellip;</option><option>Submitted</option><option>Under review</option><option>More info needed</option><option>Approved</option><option>Denied</option><option>Appealing</option></select></td>
+          <td><textarea name="tr-notes-1" placeholder="What happened next"></textarea></td>
+        </tr>
+        <tr>
+          <td><input type="text" name="tr-benefit-2"></td>
+          <td><input type="text" name="tr-office-2"></td>
+          <td><input type="date" name="tr-date-2"></td>
+          <td><select name="tr-method-2"><option value="">Pick&hellip;</option><option>Online</option><option>Phone</option><option>Mail</option><option>In person</option></select></td>
+          <td><input type="text" name="tr-confirm-2" placeholder="confirmation #"></td>
+          <td><input type="date" name="tr-followup-2"></td>
+          <td><select name="tr-status-2"><option value="">Pick&hellip;</option><option>Submitted</option><option>Under review</option><option>More info needed</option><option>Approved</option><option>Denied</option><option>Appealing</option></select></td>
+          <td><textarea name="tr-notes-2" placeholder="What happened next"></textarea></td>
+        </tr>
+        <tr>
+          <td><input type="text" name="tr-benefit-3"></td>
+          <td><input type="text" name="tr-office-3"></td>
+          <td><input type="date" name="tr-date-3"></td>
+          <td><select name="tr-method-3"><option value="">Pick&hellip;</option><option>Online</option><option>Phone</option><option>Mail</option><option>In person</option></select></td>
+          <td><input type="text" name="tr-confirm-3" placeholder="confirmation #"></td>
+          <td><input type="date" name="tr-followup-3"></td>
+          <td><select name="tr-status-3"><option value="">Pick&hellip;</option><option>Submitted</option><option>Under review</option><option>More info needed</option><option>Approved</option><option>Denied</option><option>Appealing</option></select></td>
+          <td><textarea name="tr-notes-3" placeholder="What happened next"></textarea></td>
+        </tr>
+        <tr>
+          <td><input type="text" name="tr-benefit-4"></td>
+          <td><input type="text" name="tr-office-4"></td>
+          <td><input type="date" name="tr-date-4"></td>
+          <td><select name="tr-method-4"><option value="">Pick&hellip;</option><option>Online</option><option>Phone</option><option>Mail</option><option>In person</option></select></td>
+          <td><input type="text" name="tr-confirm-4" placeholder="confirmation #"></td>
+          <td><input type="date" name="tr-followup-4"></td>
+          <td><select name="tr-status-4"><option value="">Pick&hellip;</option><option>Submitted</option><option>Under review</option><option>More info needed</option><option>Approved</option><option>Denied</option><option>Appealing</option></select></td>
+          <td><textarea name="tr-notes-4" placeholder="What happened next"></textarea></td>
+        </tr>
+        <tr>
+          <td><input type="text" name="tr-benefit-5"></td>
+          <td><input type="text" name="tr-office-5"></td>
+          <td><input type="date" name="tr-date-5"></td>
+          <td><select name="tr-method-5"><option value="">Pick&hellip;</option><option>Online</option><option>Phone</option><option>Mail</option><option>In person</option></select></td>
+          <td><input type="text" name="tr-confirm-5" placeholder="confirmation #"></td>
+          <td><input type="date" name="tr-followup-5"></td>
+          <td><select name="tr-status-5"><option value="">Pick&hellip;</option><option>Submitted</option><option>Under review</option><option>More info needed</option><option>Approved</option><option>Denied</option><option>Appealing</option></select></td>
+          <td><textarea name="tr-notes-5" placeholder="What happened next"></textarea></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Tips</h2>
+    <ul>
+      <li>Write down the confirmation number &mdash; you&rsquo;ll need it every time you call.</li>
+      <li>Set a follow-up reminder two weeks after applying if you haven&rsquo;t heard back.</li>
+      <li>If an application is denied, read the notice carefully: it will tell you how to appeal and the deadline.</li>
+      <li>Keep all denial and approval letters in the same folder as this tracker.</li>
+    </ul>
+  </section>
+
+  <footer>
+    &copy; 2026 <strong>Asdale Dynamics, LLC</strong>. Not legal, tax, or medical advice.
+  </footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

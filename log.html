@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appointment Log | Free Senior Benefits Kit | Asdale Dynamics, LLC</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="print.css" media="print">
+</head>
+<body>
+<header class="noprint">
+  <h1>Appointment Log</h1>
+  <p>Write down phone calls and office visits with benefits agencies: who you spoke with, what was discussed, and what happens next.</p>
+  <div class="toolbar">
+    <a class="btn secondary" href="index.html">Back to kit</a>
+    <button class="btn" id="print-btn">Print log</button>
+  </div>
+</header>
+<main>
+  <section>
+    <h2>Appointment log</h2>
+    <p class="small">Log every call or visit the same day, while it&rsquo;s fresh. Note names &mdash; they matter when you call back.</p>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:11%">Date</th>
+          <th style="width:11%">Time</th>
+          <th style="width:18%">Agency / office</th>
+          <th style="width:16%">Person spoken with</th>
+          <th style="width:14%">Phone / extension</th>
+          <th style="width:12%">In person or phone</th>
+          <th>What was discussed</th>
+          <th style="width:16%">Next steps / follow-up</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><input type="date" name="log-date-1"></td>
+          <td><input type="text" name="log-time-1" placeholder="e.g. 10:30 AM"></td>
+          <td><input type="text" name="log-office-1" placeholder="e.g. SNAP office"></td>
+          <td><input type="text" name="log-person-1" placeholder="name"></td>
+          <td><input type="text" name="log-phone-1" placeholder="number"></td>
+          <td><select name="log-how-1"><option value="">Pick&hellip;</option><option>Phone</option><option>In person</option><option>Video</option></select></td>
+          <td><textarea name="log-discussed-1" placeholder="What was said"></textarea></td>
+          <td><textarea name="log-next-1" placeholder="What happens next"></textarea></td>
+        </tr>
+        <tr>
+          <td><input type="date" name="log-date-2"></td>
+          <td><input type="text" name="log-time-2" placeholder="e.g. 10:30 AM"></td>
+          <td><input type="text" name="log-office-2" placeholder="e.g. SNAP office"></td>
+          <td><input type="text" name="log-person-2" placeholder="name"></td>
+          <td><input type="text" name="log-phone-2" placeholder="number"></td>
+          <td><select name="log-how-2"><option value="">Pick&hellip;</option><option>Phone</option><option>In person</option><option>Video</option></select></td>
+          <td><textarea name="log-discussed-2" placeholder="What was said"></textarea></td>
+          <td><textarea name="log-next-2" placeholder="What happens next"></textarea></td>
+        </tr>
+        <tr>
+          <td><input type="date" name="log-date-3"></td>
+          <td><input type="text" name="log-time-3" placeholder="e.g. 10:30 AM"></td>
+          <td><input type="text" name="log-office-3" placeholder="e.g. SNAP office"></td>
+          <td><input type="text" name="log-person-3" placeholder="name"></td>
+          <td><input type="text" name="log-phone-3" placeholder="number"></td>
+          <td><select name="log-how-3"><option value="">Pick&hellip;</option><option>Phone</option><option>In person</option><option>Video</option></select></td>
+          <td><textarea name="log-discussed-3" placeholder="What was said"></textarea></td>
+          <td><textarea name="log-next-3" placeholder="What happens next"></textarea></td>
+        </tr>
+        <tr>
+          <td><input type="date" name="log-date-4"></td>
+          <td><input type="text" name="log-time-4" placeholder="e.g. 10:30 AM"></td>
+          <td><input type="text" name="log-office-4" placeholder="e.g. SNAP office"></td>
+          <td><input type="text" name="log-person-4" placeholder="name"></td>
+          <td><input type="text" name="log-phone-4" placeholder="number"></td>
+          <td><select name="log-how-4"><option value="">Pick&hellip;</option><option>Phone</option><option>In person</option><option>Video</option></select></td>
+          <td><textarea name="log-discussed-4" placeholder="What was said"></textarea></td>
+          <td><textarea name="log-next-4" placeholder="What happens next"></textarea></td>
+        </tr>
+        <tr>
+          <td><input type="date" name="log-date-5"></td>
+          <td><input type="text" name="log-time-5" placeholder="e.g. 10:30 AM"></td>
+          <td><input type="text" name="log-office-5" placeholder="e.g. SNAP office"></td>
+          <td><input type="text" name="log-person-5" placeholder="name"></td>
+          <td><input type="text" name="log-phone-5" placeholder="number"></td>
+          <td><select name="log-how-5"><option value="">Pick&hellip;</option><option>Phone</option><option>In person</option><option>Video</option></select></td>
+          <td><textarea name="log-discussed-5" placeholder="What was said"></textarea></td>
+          <td><textarea name="log-next-5" placeholder="What happens next"></textarea></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Phone-call script (fill in before you dial)</h2>
+    <table>
+      <tbody>
+        <tr>
+          <td><strong>My name:</strong></td>
+          <td><input type="text" name="script-name" placeholder=""></td>
+        </tr>
+        <tr>
+          <td><strong>My case / client number (if any):</strong></td>
+          <td><input type="text" name="script-case" placeholder=""></td>
+        </tr>
+        <tr>
+          <td><strong>Benefit I&rsquo;m calling about:</strong></td>
+          <td><input type="text" name="script-benefit" placeholder="e.g. SNAP"></td>
+        </tr>
+        <tr>
+          <td><strong>My question:</strong></td>
+          <td><textarea name="script-question" placeholder="What do I need to know?"></textarea></td>
+        </tr>
+        <tr>
+          <td><strong>What they told me:</strong></td>
+          <td><textarea name="script-answer" placeholder="Write it down during the call."></textarea></td>
+        </tr>
+        <tr>
+          <td><strong>Follow-up promised by them:</strong></td>
+          <td><input type="text" name="script-followup" placeholder="date and what they said they&rsquo;d do"></td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="small">If you get transferred, write down the new person&rsquo;s name and a reference number before you hang up.</p>
+  </section>
+
+  <footer>
+    &copy; 2026 <strong>Asdale Dynamics, LLC</strong>. Not legal, tax, or medical advice.
+  </footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
